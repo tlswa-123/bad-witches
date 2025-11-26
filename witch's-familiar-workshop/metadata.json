@@ -1,0 +1,7 @@
+{
+  "name": "Witch's Familiar Workshop",
+  "description": "Transform everyday objects into magical animal companions using ancient spells (and Gemini AI). Summon them with your voice and release them into the Magic Forest.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
