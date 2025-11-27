@@ -1,0 +1,8 @@
+{
+  "name": "Witch's Familiar Workshop",
+  "description": "A magical experience where real-world objects are transformed into animated familiars using Alchemy and AI. (React Implementation)",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
